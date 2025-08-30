@@ -23,11 +23,11 @@ const Nav = () => {
       [
         {
           opacity: 1,
-          transform: "translateY(0)",
+          transform: "scale(1)",
         },
         {
           opacity: 0.4,
-          transform: "translateY(-35%)",
+          transform: "scale(0.5)",
         },
       ],
       {
